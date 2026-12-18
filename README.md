@@ -13,6 +13,8 @@ Projekt zbudowany metodą Ralpha (autonomiczna pętla kodowania z Claude Code)
 — metodologia i specyfikacja: `CLAUDE.md`, lista zadań: `PRD.json`, instrukcja
 pracy z gotowym narzędziem: `WORKFLOW.md`.
 
+Diagramy: [`uml-diagram.md`](uml-diagram.md) (sekwencja UML), [`bpmn-diagram.svg`](bpmn-diagram.svg) (proces, BPMN 2.0; źródło do otwarcia w [demo.bpmn.io](https://demo.bpmn.io): [`bpmn-diagram.bpmn`](bpmn-diagram.bpmn)).
+
 ## `feed-cleaner` — instalacja i uruchomienie
 
 ### Instalacja
