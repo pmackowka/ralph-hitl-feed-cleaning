@@ -9,6 +9,8 @@ z podanym powodem. Wynik (`clean.parquet` + raport jakości) można dalej
 przetransformować do formatu czytanego przez Google Merchant Center (TSV/XML)
 i na tej podstawie uruchomić kampanię produktową w Google Ads.
 
+> **Status:** projekt ukończony, nie jest już rozwijany.
+
 Projekt zbudowany metodą Ralpha (autonomiczna pętla kodowania z Claude Code)
 — metodologia i specyfikacja: `CLAUDE.md`, lista zadań: `PRD.json`, instrukcja
 pracy z gotowym narzędziem: `WORKFLOW.md`.

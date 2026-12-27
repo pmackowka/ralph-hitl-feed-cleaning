@@ -1,5 +1,7 @@
 # Ralph — Projekt testowy #1: CLI do czyszczenia feedu produktowego
 
+> **Status od 2026-12-27: ZAMROŻONY.** Projekt jest ukończony i nie jest rozwijany. Niczego nie naprawiaj, nie aktualizuj i nie włączaj bez prośby właściciela. Repo nie ma workflowów ani harmonogramów. Przywrócenie: niczego nie trzeba włączać, usuń tę notkę i zdanie o statusie z `README.md`.
+
 > Rozszerzona notatka o ideologii i mechanice Ralpha (Autonomiczna Pętla Kodowania): `/Users/p/Documents/dev/Knowledge-Base/wiki/AI/Ralph-Autonomiczna-Petla-Kodowania.md`
 
 ## Co ma robić
